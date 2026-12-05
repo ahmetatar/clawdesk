@@ -110,7 +110,7 @@ private:
 
   // -- top bar: icon + clock + toggle --
   void drawTopBar() {
-    _tft->pushImage(8, 2, CLAWD_MINI_W, CLAWD_MINI_H, clawd_mini);
+    _tft->pushImage(6, (44 - CLAWD_ICON_H) / 2, CLAWD_ICON_W, CLAWD_ICON_H, clawd_icon);
     drawClock();          // the toggle is drawn last, at the end of render()
   }
 
